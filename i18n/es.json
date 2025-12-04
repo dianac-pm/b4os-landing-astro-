@@ -46,19 +46,19 @@
       "cta_secondary": "Conocer las Residencias"
     },
         "chaincode_boss": {
-          "hero_title": "₿OSS (Bitcoin Open-Source Software)",
-          "hero_subtitle": "Iniciativa de Chaincode Labs para desarrolladores que buscan comenzar su carrera en Bitcoin open-source.",
-          "cta_primary": "Aceptar el Reto",
+          "hero_title": "₿OSS Challenge 2026",
+          "hero_subtitle": "Reto de programación para devs que se atreven a dar el salto a Bitcoin Open-Source.",
+          "cta_primary": "Acepto el Reto",
           "registration": {
-                        "title": "¿Listo para unirte al ₿OSS Challenge 2026?",
-                        "description": "El ₿OSS Challenge 2026 está abierto para desarrolladores que sueñan con trabajar en Bitcoin open source. El proceso de registro es completamente gratuito.",
+                        "title": "¿Te unes al desafío?",
+                        "description": "El ₿OSS Challenge 2026 está abierto y registrarse es completamente gratuito. Por registrarte con B4OS obtienes los siguientes beneficios exclusivos:",
             "career": {
-              "title": "Cambia tu carrera en 2026",
-              "body": "Escribe código que perdurará generaciones. Alcanza la libertad profesional. Trabaja con las mentes más brillantes para resolver los problemas de ingeniería y diseño más interesantes."
+              "title": "Beneficios B4OS:",
+              "body": "Discord para dudas Comunidad de grantees de B4OS Grupos de estudios Mentorship "
             },
             "path": {
-              "title": "El camino no es recto",
-              "body": "Es largo, sinuoso y diferente para cada persona. El ₿OSS Challenge te apoya en el viaje mientras fomenta el espíritu proactivo y autodidacta que requiere el open source."
+              "title": "Y para los mejores devs:",
+              "body": "Residencias en Brasil, España y México Patrocinio para asistir a conferencias en todo el mundo Clases de inglés y portugués"
             },
             "closing": "Únete al ₿OSS Challenge hoy y descubre hasta dónde puedes llegar.",
             "period": {
